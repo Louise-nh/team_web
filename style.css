@@ -89,7 +89,7 @@ a {
 .hero {
   position: relative;
   display: grid;
-  min-height: min(50vh, 400px);
+  min-height: min(60vh, 500px);
   place-items: center;
   padding: 5rem 1.5rem;
   isolation: isolate;
